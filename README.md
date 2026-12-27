@@ -19,7 +19,7 @@ Flutter 3.35 veya üstü ve bir Supabase projesi gerekir.
 
    ```bash
    flutter create --project-name flutter_supabase_auth .
-   rm test/widget_test.dart   # şablon testi bu projeye uymaz
+   rm test/widget_test.dart   
    flutter pub get
    ```
 
@@ -37,7 +37,6 @@ Flutter 3.35 veya üstü ve bir Supabase projesi gerekir.
    flutter run --dart-define=SUPABASE_URL=<proje-url> --dart-define=SUPABASE_KEY=<publishable-anahtar>
    ```
 
-`service_role` veya secret anahtarı uygulamada kullanma.
 
 ## Testler
 
