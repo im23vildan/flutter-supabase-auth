@@ -15,6 +15,7 @@ Flutter ve Supabase Auth ile e-posta/şifre kayıt ve giriş ekranı. Siyah beya
 - Açık / koyu tema
 - Form doğrulama ve şifre göster / gizle
 - İstek sürerken butonun kilitlenmesi
+- SupaBase veri tabanına kayıt işlemi
 
 ## Kurulum
 
