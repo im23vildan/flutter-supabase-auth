@@ -1,6 +1,6 @@
 # Flutter Supabase Auth
 
-Flutter ve Supabase Auth ile e-posta/şifre kayıt ve giriş ekranı. Siyah beyaz, açık ve koyu temalı.
+Flutter ve Supabase Auth ile kayıt ve giriş ekranı. 
 
 <img width=200  alt="Screenshot_1798448819" src="https://github.com/user-attachments/assets/3c0f25c8-e4ac-40a5-beb6-2529a6488672" />
 <img width=200 alt="Screenshot_1798448832" src="https://github.com/user-attachments/assets/febbbc0c-0bb0-4b89-81b7-dfd692db5e4d" />
