@@ -2,10 +2,10 @@
 
 Flutter ve Supabase Auth ile e-posta/şifre kayıt ve giriş ekranı. Siyah beyaz, açık ve koyu temalı.
 
-<img width="250"  alt="Screenshot_1798448828" src="https://github.com/user-attachments/assets/d3b1561b-8aa3-4316-a7e6-d290383e75a2" />
-<img width="250"  alt="Screenshot_1798448824" src="https://github.com/user-attachments/assets/36de5a50-e91c-4278-8238-fb902c6e6d8a" />
-<img width="250"  alt="Screenshot_1798448819" src="https://github.com/user-attachments/assets/3c0f25c8-e4ac-40a5-beb6-2529a6488672" />
-<img width="250"  alt="Screenshot_1798448832" src="https://github.com/user-attachments/assets/febbbc0c-0bb0-4b89-81b7-dfd692db5e4d" />
+<img width=%25  alt="Screenshot_1798448828" src="https://github.com/user-attachments/assets/d3b1561b-8aa3-4316-a7e6-d290383e75a2" />
+<img width=%25   alt="Screenshot_1798448824" src="https://github.com/user-attachments/assets/36de5a50-e91c-4278-8238-fb902c6e6d8a" />
+<img width=%25   alt="Screenshot_1798448819" src="https://github.com/user-attachments/assets/3c0f25c8-e4ac-40a5-beb6-2529a6488672" />
+<img width=%25  alt="Screenshot_1798448832" src="https://github.com/user-attachments/assets/febbbc0c-0bb0-4b89-81b7-dfd692db5e4d" />
 
 
 ## Özellikler
